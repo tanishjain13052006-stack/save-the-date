@@ -1,0 +1,45 @@
+body{
+    margin:0;
+    background:black;
+    display:flex;
+    justify-content:center;
+}
+
+.design{
+    position:relative;
+    width:90vw;
+    max-width:900px;
+}
+
+.bg{
+    width:100%;
+    display:block;
+}
+
+/* ❤️ HEART POSITION (ONLY THIS CHANGE KARNA) */
+.heart-box{
+    position:absolute;
+    top:55%;
+    left:50%;
+    width:45%;
+    transform:translate(-50%,-50%);
+}
+
+.heart{
+    width:100%;
+}
+
+#scratch{
+    position:absolute;
+    top:0;
+    left:0;
+}
+
+#confetti{
+    position:fixed;
+    top:0;
+    left:0;
+    pointer-events:none;
+    opacity:0;
+    transition:opacity 2s;
+}
